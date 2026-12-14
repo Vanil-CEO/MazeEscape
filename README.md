@@ -12,8 +12,6 @@ A 2D adventure puzzle game for Windows, built in Unity 6 and C#. Explore five un
 
 ## Play or build
 
-For the prebuilt Windows version, see [Releases](https://github.com/Vanil-CEO/MazeEscape/releases). Extract the complete archive and run **MazeEscape.exe**.
-
 To open the source, add the repository folder in Unity Hub with **Unity 6000.0.39f1**. Open **Assets/Scenes/MazeEscape.unity** and press **Play**. The Unity editor menu **Tools > Maze Escape > Build Windows** creates a standalone Windows build.
 
 Move with WASD or the arrow keys. Press Esc to pause. Walk up to the key to collect it and to the gate to exit.
